@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.6.2"
+  version: "0.7.0"
 
 package:
   name: pyuspto
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pyUSPTO/pyuspto-${{ version }}.tar.gz
-  sha256: 64ee2ef344d41e5ac597240205d89781c1244538fb590f9cff4ece64d3463ffd
+  sha256: baa88c97d29fab6fa967a707a989460c130c1f41b00001f3663b0a397fdb6214
 
 build:
   number: 0
